@@ -53,4 +53,4 @@ jobs:
           app-name: 'bukolaapp1234'
           slot-name: 'Production'
           package: .
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_DE49BB9B54D843BAB7126E3C61EA2050 }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_9AC449295126408094B00A02EBB0748A }}
